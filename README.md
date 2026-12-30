@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Danni Chen
 
-<!--
-**kent2025web3-star/kent2025web3-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of **FYM LITRUST LLC** and graduate of **Cambridge Judge Business School (University of Cambridge)**. I build AI-native web and mobile products end-to-end.
 
-Here are some ideas to get you started:
+#### What I'm Building
+- **[Hawk Trend](https://hawktrend.com)** ([@HawkTrend](https://x.com/HawkTrend)) — Cross-market quantitative research & analytics terminal across crypto, equities, and macro futures (Web, iOS & Android).
+- **Native iOS & Android Apps** — Multiple consumer utility and health apps actively shipping through TestFlight and App Store releases.
+- **[BraveMeet](https://bravemeet.com/games)** — Social & web gaming platform.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Stack & Workflow
+- TypeScript, Next.js, Cloudflare Workers, SwiftUI, Android
+- AI-native engineering pipeline powered by **Grok Bot** & **Grok Build** (full-stack shipping, automated QA, and localization)
+
+Contact: [hello@hawktrend.com](mailto:hello@hawktrend.com) · [hawktrend.com](https://hawktrend.com)
